@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resume Relay: stop in one room, resume in another</title>
 <meta name="claude:search" content="A dark, poster-style product website for Resume Relay, home theater software that copies resume points between players and shows live movie posters outside rooms. It has a how-it-works diagram, app screenshots, animated poster screens, a pricing section with a player-count price calculator, an FAQ, and Terms, Refund and Privacy pages.">
-<meta name="description" content="Resume Relay copies resume points and watched marks between your Zidoo players, Kodi (NVIDIA Shield), Plex and Jellyfin, and puts a live movie poster outside every room. Free to download.">
+<meta name="description" content="Resume Relay copies resume points and watched marks between your Zidoo players, Kodi (NVIDIA Shield), Plex, Jellyfin and Emby, and puts a live movie poster outside every room. Free to download.">
 <meta property="og:title" content="Resume Relay">
-<meta property="og:description" content="Stop in one room, resume in another. Free for Zidoo, Kodi, Plex and Jellyfin; Live Poster for Kaleidescape, Apple TV and PlayStation by yearly subscription.">
+<meta property="og:description" content="Stop in one room, resume in another. Free for Zidoo, Kodi, Plex, Jellyfin and Emby; Live Poster for Kaleidescape, Apple TV and PlayStation by yearly subscription.">
 <meta property="og:image" content="https://ckenisell.github.io/img/social.png">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -41,7 +41,7 @@
           Download free</a>
         <a class="btn" href="#pricing">See prices</a>
       </div>
-      <p class="fine">Windows · Ubuntu · Docker and NAS (Synology, uGreen and others) · Free for Zidoo, Kodi, Plex and Jellyfin</p>
+      <p class="fine">Windows · Ubuntu · Docker and NAS (Synology, uGreen and others) · Free for Zidoo, Kodi, Plex, Jellyfin and Emby</p>
     </div>
 
     <!-- Two rooms: the resume point travels from one TV to the other -->
@@ -94,7 +94,7 @@
       <div class="step"><div class="num">1</div>
         <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="12" width="52" height="32" rx="5" stroke="#F0B44C" stroke-width="3"/><rect x="24" y="21" width="5" height="14" rx="1.5" fill="#F0B44C"/><rect x="35" y="21" width="5" height="14" rx="1.5" fill="#F0B44C"/><path d="M22 52h20" stroke="#9C99B5" stroke-width="3" stroke-linecap="round"/></svg>
         <h3>You stop watching</h3>
-        <p>On any Zidoo, in Kodi on an NVIDIA Shield, or in Plex or Jellyfin. A short stop counts too.</p></div>
+        <p>On any Zidoo, in Kodi on an NVIDIA Shield, or in Plex, Jellyfin or Emby. A short stop counts too.</p></div>
       <div class="step"><div class="num">2</div>
         <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="22" stroke="#F0B44C" stroke-width="3" stroke-dasharray="6 5"/><path d="M27 23l13 9-13 9z" fill="#F0B44C"/><path d="M50 14l4 4-4 4" stroke="#F0B44C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <h3>It copies your place</h3>
@@ -171,6 +171,7 @@
       <div><span class="dotc" style="background:#17B2E7"></span><br>Kodi (NVIDIA Shield)<small>Free · beta</small></div>
       <div><span class="dotc" style="background:#F0B44C"></span><br>Plex<small>Free</small></div>
       <div><span class="dotc" style="background:#A985F2"></span><br>Jellyfin<small>Free</small></div>
+      <div><span class="dotc" style="background:#52B54B"></span><br>Emby<small>Free · beta</small></div>
       <div><span class="dotc" style="background:#7399BD"></span><br>Kaleidescape<small>Live Poster · subscription</small></div>
       <div><span class="dotc" style="background:#A1A1A6"></span><br>Apple TV<small>Live Poster · subscription</small></div>
       <div><span class="dotc" style="background:#4C7BF4"></span><br>PlayStation 5<small>Live Poster · subscription</small></div>
@@ -181,9 +182,9 @@
       <div>
         <h3>Free, forever <span class="tag">$0</span></h3>
         <ul class="ticks">
-          <li>Resume points and watched marks copied between Zidoos, Kodi, Plex and Jellyfin, in every direction</li>
+          <li>Resume points and watched marks copied between Zidoos, Kodi, Plex, Jellyfin and Emby, in every direction</li>
           <li>Activity, Progress Reset and Watch Sync tabs</li>
-          <li>Live Poster for what plays on a Zidoo, Kodi, Plex or Jellyfin</li>
+          <li>Live Poster for what plays on a Zidoo, Kodi, Plex, Jellyfin or Emby</li>
           <li>Live Poster screen apps for Roku, Fire TV, Android and Google TV</li>
         </ul>
       </div>
@@ -280,7 +281,7 @@
     <div class="center"><div class="eyebrow">Questions</div><h2>Good to know</h2></div>
     <div class="faq">
       <details open><summary>Do I need a subscription to use Resume Relay?</summary>
-        <p>No. Copying resume points and watched marks between Zidoos, Kodi, Plex and Jellyfin is free, and so is Live Poster for
+        <p>No. Copying resume points and watched marks between Zidoos, Kodi, Plex, Jellyfin and Emby is free, and so is Live Poster for
           those players. A subscription is only for following a Kaleidescape, an Apple TV or a PlayStation 5 on Live Poster.</p></details>
       <details><summary>What does the free trial include?</summary>
         <p>Ten days of everything a subscription gives that player, with no card and nothing to cancel. Each player can
@@ -302,13 +303,17 @@
         <p>Yes, with Kodi (free, in beta). In Kodi, turn on <b>Settings → Services → Control → Allow remote control from
           applications on other systems</b>, then scan for it in Resume Relay. Pair once with the code your TV shows, and
           Resume Relay can also wake the Shield, open Kodi and put it to sleep, as it does a Zidoo.</p></details>
+      <details><summary>Does it work with Emby?</summary>
+        <p>Yes (free, in beta). In Resume Relay's Settings, the Emby card finds your server; sign in once as an Emby
+          administrator (or paste an API key) and add the users whose progress you want to sync. Emby Premiere isn't
+          needed.</p></details>
       <details><summary>Who handles the payment?</summary>
         <p>Paddle.com, our online reseller and merchant of record. Paddle processes your payment and sends your receipts;
           your card details never reach Resume Relay or me.</p></details>
       <details><summary>What do I need to run it?</summary>
         <p>A Windows 10 or 11 PC, an Ubuntu computer, or a NAS that runs Docker (Synology, uGreen, QNAP, Unraid, TrueNAS),
           left on while you watch, and Zidoo players with Home Theater 5.1.11 or newer, or Kodi (on an NVIDIA Shield or another
-          Android TV box). Plex and Jellyfin are optional.
+          Android TV box). Plex, Jellyfin and Emby are optional.
           <a href="https://github.com/ckenisell/resume-relay#requirements">Full requirements</a>.</p></details>
     </div>
   </div>
